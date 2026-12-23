@@ -1,6 +1,6 @@
 # Signal Processing Labs
 
-This repository contains the weekly assignments and lab material for the Signal Processing course.
+This repository contains the weekly assignments and lab material for the Signal Processing course at TU Delft.
 
 ## Folder structure
 
@@ -88,3 +88,8 @@ The interpreter is located at:
 ```
 
 Because the `.venv` is shared at the repository root, notebooks in any `Week <n>` folder can use the same environment.
+
+## Contributors
+
+- Oleh Dzoba
+- Thanos Oikonomou
