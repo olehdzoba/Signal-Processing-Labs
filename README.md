@@ -13,7 +13,7 @@ The labs are Python Jupyter notebooks (`.ipynb`) that combine explanations, prog
 | IV | Complex exponentials and Fourier series | Signal harmonics and phase shifts, and a step counter |
 | VI | DTFT and DFT | Magnitude and phase spectra, whistle tone estimation |
 | VII | Frequency response and Fourier-domain convolution | FIR filter design, step counter revisited |
-| VIII | Signal processing in action (Option A) | MP3-style music compression, Shazam-style music identification |
+| VIII | Signal processing in action | MP3-style music compression, Shazam-style music identification |
 
 ## Folder structure
 
