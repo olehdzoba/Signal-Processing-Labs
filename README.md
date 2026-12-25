@@ -2,6 +2,19 @@
 
 This repository contains the weekly assignments and lab material for the Signal Processing course at TU Delft.
 
+## Lab contents
+
+The labs are Python Jupyter notebooks (`.ipynb`) that combine explanations, programming exercises and written questions.
+
+| Week | Topics | Assignments |
+| --- | --- | --- |
+| II | Superposition and convolution | Finding an unknown impulse response, speech enhancement with FIR filters, differential audio compression |
+| III | Filters and sampling | Aliasing, speed estimation from GPS data |
+| IV | Complex exponentials and Fourier series | Signal harmonics and phase shifts, and a step counter |
+| VI | DTFT and DFT | Magnitude and phase spectra, whistle tone estimation |
+| VII | Frequency response and Fourier-domain convolution | FIR filter design, step counter revisited |
+| VIII | Signal processing in action (Option A) | MP3-style music compression, Shazam-style music identification |
+
 ## Folder structure
 
 ```text
